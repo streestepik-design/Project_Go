@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MultiMarket — Главная</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+      
+        <header>
+            <h1>📦 MultiMarket</h1>
+            <nav class="main-nav">
+                <a href="index.html" class="nav-link active">Магазин</a>
+                <a href="admin.html" class="nav-link">Админ-панель</a>
+                <a href="about.html" class="nav-link">О проекте</a>
+            </nav>
+        </header>
+
+        
+        <main class="main-content market-layout">
+        
+            <section class="catalog-section">
+                <h2>Каталог товаров</h2>
+                <div id="categoryMenu" class="category-tabs"></div>
+                <div id="itemsList" class="products-grid"></div>
+            </section>
+
+        
+            <section class="cart-section">
+                <h2>🛒 Корзина</h2>
+                <div id="cartList">
+                    <p class="placeholder-text">Корзина пуста</p>
+                </div>
+                <hr>
+                <div class="cart-total">
+                    <strong>Итого: </strong><span id="cartTotalSum">0</span> руб.
+                </div>
+                <button class="btn-clear-cart" onclick="clearCart()">Очистить корзину</button>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

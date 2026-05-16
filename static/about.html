@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MultiMarket — О проекте</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <h1>ℹ️ О проекте</h1>
+            <nav class="main-nav">
+                <a href="index.html" class="nav-link">Магазин</a>
+                <a href="admin.html" class="nav-link">Админ-панель</a>
+                <a href="about.html" class="nav-link active">О проекте</a>
+            </nav>
+        </header>
+
+        <main class="about-content">
+            <section class="info-card">
+                <h2>Студент-разработчик</h2>
+                <p><strong>ФИО:</strong> Твое Имя и Фамилия</p>
+                <p><strong>Группа:</strong> Твоя Группа (например, ИТ-24)</p>
+                <p><strong>Назначение:</strong> Лабораторная работа / Проект для сдачи рейтинга</p>
+            </section>
+
+            <section class="info-card">
+                <h2>Технологический стек</h2>
+                <ul class="tech-list">
+                    <li><strong>Backend:</strong> Go (Golang) — стандартная библиотека <code>net/http</code> для построения REST JSON API.</li>
+                    <li><strong>Database:</strong> SQLite 3 — легковесная реляционная СУБД для хранения товаров и категорий.</li>
+                    <li><strong>Frontend:</strong> Vanilla JS (Чистый JavaScript без фреймворков) для реактивного обновления интерфейса через <code>fetch API</code>.</li>
+                    <li><strong>Storage:</strong> <code>LocalStorage</code> браузера для сохранения состояния корзины между сессиями.</li>
+                </ul>
+            </section>
+
+            <section class="info-card">
+                <h2>Реализованный функционал</h2>
+                <ol class="features-list">
+                    <li>Разделение бэкенда на независимые пакеты (папки <code>handlers</code> и <code>models</code>).</li>
+                    <li>Автоматическая инициализация базы данных и создание таблиц при первом старте сервера.</li>
+                    <li>Многостраничная маршрутизация встроенными средствами Go.</li>
+                    <li>Полный CRUD-цикл: динамическое создание (POST) и удаление (DELETE) товаров.</li>
+                    <li>Клиентская корзина с автоматическим пересчетом итоговой суммы.</li>
+                </ol>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>
